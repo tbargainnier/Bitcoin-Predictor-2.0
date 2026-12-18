@@ -1,0 +1,9 @@
+{
+  "name": "btc15-predictor",
+  "version": "2.2.0",
+  "description": "BTC 15-minute predictor (runs on your computer)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22" },
+  "private": true
+}
